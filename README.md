@@ -1,16 +1,27 @@
-## Hi there 👋
+## 💜 Olá, meu nome é Rafael!
 
-<!--
-**Sukeru14/Sukeru14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Minhas Skills
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+  <img height="40" src="https://icon.icepanel.io/Technology/svg/JavaScript.svg" alt="Javascript"/>
+  <img width="12" />
+  <img height="40" src="https://icon.icepanel.io/Technology/svg/TypeScript.svg" alt="Typescript"/>
+  <img width="12" />
+  <img height="40" src="https://icon.icepanel.io/Technology/svg/Node.js.svg" alt="Nodejs"/>
+  <img width="12" />
+  <img height="40" src="https://icon.icepanel.io/Technology/svg/HTML5.svg" alt="HTML5"/>
+  <img width="12" />
+  <img height="40" src="https://icon.icepanel.io/Technology/svg/CSS3.svg" alt="CSS"/>
+  <img width="12" />
+  <img height="40" src="https://icon.icepanel.io/Technology/svg/PostgresSQL.svg" alt="PostegreSQL"/>
+  <img width="12" />
+  <img height="40" src="https://icon.icepanel.io/Technology/png-shadow-512/SQLite.png" alt="SQLite"/>
+  <img width="12" />
+  <img height="40" src="https://icon.icepanel.io/Technology/svg/Python.svg" alt="Python"/>
+  <img width="12" />
+  <img height="40" src="https://icon.icepanel.io/Technology/svg/Java.svg" alt="Java"/>
+  <img width="12" />
+  <img height="40" src="https://icon.icepanel.io/Technology/svg/Docker.svg" alt="Docker"/>
+  <img width="12" />
+  <img height="40" src="https://icon.icepanel.io/Technology/svg/C.svg" alt="C"/>
+</div>
